@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+release/
+coverage/
+.claude/
+.sii/
+.arts/
+temp_asar/
+CLAUDE.md
+.DS_Store
+*.log
+*.exe
+*.blockmap
+.env*
+!.env.example
